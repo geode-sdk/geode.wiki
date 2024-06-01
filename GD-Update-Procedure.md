@@ -59,6 +59,11 @@ https://gist.github.com/matcool/05f8d1dbfa594ef81550dca49c76f01f
 for gdstring.lib use this:
 https://gist.github.com/matcool/3261e808bfc2785436b4ff2a3807b2e7
 
+## 3. patch addresses
+Geode has some patch and hook addresses embedded like dynamic_cast for macos and empty gd::string for android and fnt cache patch and glfw box patch for windows 
+
+there might be some stuff i forgot right now
+
 ---
 
 ok i think thats all?
