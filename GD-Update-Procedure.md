@@ -27,9 +27,11 @@ do the steps of 1 but now with the symbol info from the new version (and the new
 run something like `git diff old.bro new.bro > changes.diff` to get the diff between the two versions.
 
 ## 5. Apply the diff
-copy the entire bindings folder for the old version, remove any function addresses (if there are any), \
-and then apply the .diff file to the GeometryDash.bro
-* idk the command for doing that lol
+~~copy the entire bindings folder for the old version, remove any function addresses (if there are any), \
+and then apply the .diff file to the GeometryDash.bro~~
+~~* idk the command for doing that lol~~
+
+diffing is a terrible idea and its very prone to wrong syntax, dont bother with this method
 
 ---
 
@@ -51,13 +53,13 @@ generate stubs for the new android binary (do this for both arches!!)
 you can get that weird objcopy from the r17c NDK, but also you can use the regular `objcopy` in termux lol
 
 ## 2. (windows) generate windows libs
-youll probably need to update libcocos2d.lib (and extensions) and gdstring.lib
+youll probably need to update libcocos2d.lib (and extensions)
 
 use a script like this to generate the .lib from the dlls:
 https://gist.github.com/matcool/05f8d1dbfa594ef81550dca49c76f01f
 
-for gdstring.lib use this:
-https://gist.github.com/matcool/3261e808bfc2785436b4ff2a3807b2e7
+~~for gdstring.lib use this:~~
+~~https://gist.github.com/matcool/3261e808bfc2785436b4ff2a3807b2e7~~
 
 ## 3. patch addresses
 Geode has some patch and hook addresses embedded like dynamic_cast for macos and empty gd::string for android and fnt cache patch and glfw box patch for windows 
