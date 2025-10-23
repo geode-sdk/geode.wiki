@@ -1,13 +1,23 @@
 Planned changes for the next major Geode update. Most of these are ABI or API breaking, which is why we have to delay them
 
+Changes marked with "⚠️" are changes that are more likely to affect more devs, or in bigger ways.
+
 ## Changes
-* Switch to using [romver](https://romversioning.github.io/romver/)?
+- [ ] ⚠️ Switch to using [romver](https://romversioning.github.io/romver/)?
   * This will likely only be done for Geode itself, and not for mods
-* Rethink dependency importance, maybe only have `required` and `optional`.
+- [ ] ⚠️ Rethink dependency importance, maybe only have `required` and `optional`.
   * Naming of the current system is confusing, perhaps recommendations should just be separate
-* Switch to `std::move_only_function` (c++23 only and unavailable, [c++20 implementation](https://github.com/zhihaoy/nontype_functional))
-* Use string_view and span in most cases of `std::string const&` and `std::vector<T> const&`
-* Add noexcept everywhere?
-* Make Layout::ignoreInvisibleChildren default to true
-* remove geode::cast::as and cacao's vectorToCCArray (move it to ccarrayext or something)
-* Make MDTextArea pimpl or just final
+- [ ] Switch to `std::move_only_function` (c++23 only and unavailable, [c++20 implementation](https://github.com/zhihaoy/nontype_functional))
+- [ ] Use string_view and span in most cases of `std::string const&` and `std::vector<T> const&`
+- [ ] Add noexcept everywhere?
+- [ ] ⚠️ Make Layout::ignoreInvisibleChildren default to true
+- [ ] remove [geode::cast::as](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/utils/casts.hpp#L13)
+- [ ] remove cacao's vectorToCCArray (move it to ccarrayext or something)
+- [ ] Make MDTextArea pimpl or just final
+- [ ] Loads of v5 changes in mod metadata validation
+  - [ ] [Remove `validateOldID`](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L68)
+  - [ ] [Old "gd" key syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L129)
+  - [ ] ⚠️ [Remove array dependencies syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L260)
+- [ ] [Remove CCDestructor](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/cocos/cocoa/CCObject.h#L56)
+- [ ] [Mod::getMetadataRef -> Mod::getMetadata](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/loader/Mod.hpp#L104)
+- [ ] [Store compat mode in MDTextArea as a member](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/ui/nodes/MDTextArea.cpp#L829)
