@@ -22,3 +22,4 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
 - [ ] [Mod::getMetadataRef -> Mod::getMetadata](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/loader/Mod.hpp#L104)
 - [ ] [Store compat mode in MDTextArea as a member](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/ui/nodes/MDTextArea.cpp#L829)
 - [ ] Expand EventV2 and make it the primary event system
+- [ ] Rewrite Task
