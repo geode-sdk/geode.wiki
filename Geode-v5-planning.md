@@ -1,6 +1,6 @@
 Planned changes for the next major Geode update. Most of these are ABI or API breaking, which is why we have to delay them
 
-Changes marked with "⚠️" are changes that are more likely to affect more devs, or in bigger ways.
+Changes marked with "⚠️" are more likely to affect more devs, or in bigger ways.
 
 ## Changes
 - [ ] ⚠️ Switch to using [romver](https://romversioning.github.io/romver/)?
