@@ -22,5 +22,6 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
 - [ ] [Remove CCDestructor](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/cocos/cocoa/CCObject.h#L56)
 - [ ] [Mod::getMetadataRef -> Mod::getMetadata](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/loader/Mod.hpp#L104)
 - [ ] [Store compat mode in MDTextArea as a member](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/ui/nodes/MDTextArea.cpp#L829)
+- [ ] Change `ColorPickPopup` to use callbacks instead of delegates
 - [ ] Expand EventV2 and make it the primary event system
 - [ ] Rewrite Task
