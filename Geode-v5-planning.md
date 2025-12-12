@@ -7,7 +7,7 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
   * This will likely only be done for Geode itself, and not for mods
 - [ ] ⚠️ Rethink dependency importance, maybe only have `required` and `optional`.
   * Naming of the current system is confusing, perhaps recommendations should just be separate
-- [ ] ⚠️ Remove some of the obsolete `CC_` macros (most importantly array/dict iteration) and make their usage tell the user about the Geode alternative
+- [ ] ⚠️ Remove some of the obsolete `CC_` macros (most importantly array/dict iteration) and make their usage tell the user about the Geode alternative (**mostly done, requires breaking bindings change to finish**)
 - [ ] Switch to `std::move_only_function` (c++23 only and unavailable, [c++20 implementation](https://github.com/zhihaoy/nontype_functional))
 - [ ] Use string_view and span in most cases of `std::string const&` and `std::vector<T> const&`
 - [ ] Add noexcept everywhere?
