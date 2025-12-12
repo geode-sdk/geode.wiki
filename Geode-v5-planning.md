@@ -12,7 +12,7 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
 - [ ] Use string_view and span in most cases of `std::string const&` and `std::vector<T> const&`
 - [ ] Add noexcept everywhere?
 - [ ] ⚠️ Make Layout::ignoreInvisibleChildren default to true
-- [ ] remove [geode::cast::as](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/utils/casts.hpp#L13)
+- [X] remove [geode::cast::as](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/utils/casts.hpp#L13)
 - [ ] remove cacao's vectorToCCArray (move it to ccarrayext or something)
 - [ ] Make MDTextArea pimpl or just final
 - [ ] Loads of v5 changes in mod metadata validation
