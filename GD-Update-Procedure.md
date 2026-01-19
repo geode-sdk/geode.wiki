@@ -56,7 +56,8 @@ you can get that weird objcopy from the r17c NDK, but also you can use the regul
 youll probably need to update libcocos2d.lib (and extensions)
 
 use a script like this to generate the .lib from the dlls:
-https://gist.github.com/matcool/05f8d1dbfa594ef81550dca49c76f01f
+OLD DO NOT USE: https://gist.github.com/matcool/05f8d1dbfa594ef81550dca49c76f01f
+NEW!!!: https://github.com/geode-sdk/bindings/blob/main/scripts/dll2lib.py
 
 ~~for gdstring.lib use this:~~
 ~~https://gist.github.com/matcool/3261e808bfc2785436b4ff2a3807b2e7~~
