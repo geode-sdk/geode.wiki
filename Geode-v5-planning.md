@@ -17,7 +17,7 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
 - [ ] Make MDTextArea pimpl or just final
 - [ ] Loads of v5 changes in mod metadata validation
   - [ ] [Remove `validateOldID`](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L68) ([Pull Request](https://github.com/geode-sdk/geode/pull/1571))
-  - [ ] [Old "gd" key syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L129 ([Pull Request](https://github.com/geode-sdk/geode/pull/1572))
+  - [ ] [Old "gd" key syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L129) ([Pull Request](https://github.com/geode-sdk/geode/pull/1572))
   - [ ] ⚠️ [Remove array dependencies syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L260) ([Pull Request](https://github.com/geode-sdk/geode/pull/1573))
 - [ ] [Remove CCDestructor](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/cocos/cocoa/CCObject.h#L56)
 - [ ] [Mod::getMetadataRef -> Mod::getMetadata](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/loader/Mod.hpp#L104) ([Pull Request](https://github.com/geode-sdk/geode/pull/1574))
