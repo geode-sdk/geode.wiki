@@ -15,15 +15,15 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
 - [X] remove [geode::cast::as](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/utils/casts.hpp#L13)
 - [ ] remove cacao's vectorToCCArray (move it to ccarrayext or something)
 - [ ] Make MDTextArea pimpl or just final
-- [ ] Loads of v5 changes in mod metadata validation
-  - [ ] [Remove `validateOldID`](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L68) ([Pull Request](https://github.com/geode-sdk/geode/pull/1571))
-  - [ ] [Old "gd" key syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L129) ([Pull Request](https://github.com/geode-sdk/geode/pull/1572))
-  - [ ] ⚠️ [Remove array dependencies syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L260) ([Pull Request](https://github.com/geode-sdk/geode/pull/1573))
+- [x] Loads of v5 changes in mod metadata validation
+  - [x] [Remove `validateOldID`](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L68)
+  - [x] [Old "gd" key syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L129)
+  - [x] ⚠️ [Remove array dependencies syntax](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/loader/ModMetadataImpl.cpp#L260)
 - [ ] [Remove CCDestructor](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/cocos/cocoa/CCObject.h#L56)
-- [ ] [Mod::getMetadataRef -> Mod::getMetadata](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/loader/Mod.hpp#L104) ([Pull Request](https://github.com/geode-sdk/geode/pull/1574))
+- [x] [Mod::getMetadataRef -> Mod::getMetadata](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/loader/Mod.hpp#L104)
 - [ ] [Store compat mode in MDTextArea as a member](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/ui/nodes/MDTextArea.cpp#L829)
 - [X] Use the `NoHashHasher` trick for other things in `GeodeNodeMetadata`, i.e. user objects
-- [ ] Change `ColorPickPopup` to use callbacks instead of delegates ([Pull Request](https://github.com/geode-sdk/geode/pull/1575))
+- [x] Change `ColorPickPopup` to use callbacks instead of delegates
 - [ ] Make Popup intercept keyBackClicked instead of checking for esc in keyDown
 - [ ] Fix FileWatcher (right now it's pretty bad and causes weird crashes and memory leaks, also windows only)
 - [ ] Expand EventV2 and make it the primary event system
