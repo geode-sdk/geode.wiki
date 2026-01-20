@@ -24,7 +24,7 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
 - [ ] [Store compat mode in MDTextArea as a member](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/src/ui/nodes/MDTextArea.cpp#L829)
 - [X] Use the `NoHashHasher` trick for other things in `GeodeNodeMetadata`, i.e. user objects
 - [x] Change `ColorPickPopup` to use callbacks instead of delegates
-- [ ] Make Popup intercept keyBackClicked instead of checking for esc in keyDown
+- [X] Make Popup intercept keyBackClicked instead of checking for esc in keyDown
 - [ ] Fix FileWatcher (right now it's pretty bad and causes weird crashes and memory leaks, also windows only)
 - [ ] Expand EventV2 and make it the primary event system
 - [ ] Rewrite Task (??)
