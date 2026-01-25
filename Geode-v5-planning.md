@@ -11,7 +11,7 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
 - [X] Switch to `std::move_only_function` (c++23 only and unavailable, [c++20 implementation](https://github.com/zhihaoy/nontype_functional))
 - [ ] Use ~~string_view~~ and span in most cases of `std::string const&` and `std::vector<T> const&` (strings mostly done!)
 - [ ] Add noexcept everywhere?
-- [ ] ⚠️ Make Layout::ignoreInvisibleChildren default to true
+- [x] ⚠️ Make Layout::ignoreInvisibleChildren default to true
 - [X] remove [geode::cast::as](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/utils/casts.hpp#L13)
 - [x] remove cacao's vectorToCCArray (move it to ccarrayext or something)
 - [ ] Make MDTextArea pimpl or just final
