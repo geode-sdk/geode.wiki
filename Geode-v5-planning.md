@@ -9,7 +9,7 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
   * Naming of the current system is confusing, perhaps recommendations should just be separate
 - [X] ⚠️ Remove some of the obsolete `CC_` macros (most importantly array/dict iteration) and make their usage tell the user about the Geode alternative (**mostly done, requires breaking bindings change to finish**)
 - [X] Switch to `std::move_only_function` (c++23 only and unavailable, [c++20 implementation](https://github.com/zhihaoy/nontype_functional))
-- [ ] Use ~~string_view~~ and span in most cases of `std::string const&` and `std::vector<T> const&` (strings mostly done!)
+- [ ] Use ~~string_view~~ and span in most cases of `std::string const&` and `std::vector<T> const&` (strings mostly done!, std vector done!)
 - [ ] Add noexcept everywhere?
 - [x] ⚠️ Make Layout::ignoreInvisibleChildren default to true
 - [X] remove [geode::cast::as](https://github.com/geode-sdk/geode/blob/504865dd24f1add4fb87f6f138f8fd0bbbc067ae/loader/include/Geode/utils/casts.hpp#L13)
