@@ -26,5 +26,5 @@ Changes marked with "⚠️" are more likely to affect more devs, or in bigger w
 - [x] Change `ColorPickPopup` to use callbacks instead of delegates
 - [X] Make Popup intercept keyBackClicked instead of checking for esc in keyDown
 - [ ] Fix FileWatcher (right now it's pretty bad and causes weird crashes and memory leaks, also windows only)
-- [ ] Expand EventV2 and make it the primary event system
-- [ ] ~~Rewrite Task (??)~~
+- [x] Expand EventV2 and make it the primary event system
+- [x] ~~Rewrite Task (??)~~
