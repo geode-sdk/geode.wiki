@@ -48,9 +48,11 @@ https://github.com/geode-sdk/geode/blob/main/loader/src/platform/windows/gdTimes
 
 ## 1. (android) Generate stubs
 generate stubs for the new android binary (do this for both arches!!)
-* `arm-linux-androideabi-objcopy --only-section=.dynsym --only-section=.dynstr libcocos2dcpp.so`
+* ~~`arm-linux-androideabi-objcopy --only-section=.dynsym --only-section=.dynstr libcocos2dcpp.so`~~
 
 you can get that weird objcopy from the r17c NDK, but also you can use the regular `objcopy` in termux lol
+
+USE THE SCRIPT IN BINDINGS REPO, IT ALSO STRIPS CTORS AND DTORS, OTHERWISE FLALERT WILL CRASH AND YOU WILL BE VERY SAD :((((
 
 ## 2. (windows) generate windows libs
 youll probably need to update libcocos2d.lib (and extensions)
