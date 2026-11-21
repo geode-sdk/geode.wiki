@@ -69,6 +69,12 @@ Geode has some patch and hook addresses embedded like dynamic_cast for macos and
 
 there might be some stuff i forgot right now
 
+## 4. update version numbers
+- loader\src\platform\windows\gdTimestampMap.hpp
+- loader\src\platform\mac\LoaderImpl.mm
+- loader\src\platform\android\LoaderImpl.cpp (this one tends to get forgotten)
+- maybe loader\src\platform\ios\LoaderImpl.mm (this one is not needed if CFBundleShortVersionString matches what we call the version)
+
 ---
 
 ok i think thats all?
